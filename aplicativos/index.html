@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aplicativos de apoio | Thiago Soares Campoli</title>
+<meta name="description" content="Recursos digitais indicados ao longo do acompanhamento psicológico.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1A2F25">
+<link rel="icon" href="../app/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F7F4;--soft:#E6EFE9;--pri:#5A7D69;--dark:#1A2F25;--ink:#1D2420;--mute:#5E6662;--sand:#B29B84;--card:#fff;--line:#DCE5DF}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{background:var(--dark);color:#FCFCFC}
+.top .in{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.2}
+.brand b{font:600 1.15rem 'Playfair Display',serif}
+.brand small{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.back{font-size:.9rem;text-decoration:none;opacity:.85;padding:8px 0}
+.back:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--dark);color:#FCFCFC;padding:28px 20px 64px}
+.hero .in{max-width:980px;margin:0 auto}
+.eyebrow{color:var(--sand);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+h1{font:500 clamp(2rem,5vw,2.9rem)/1.15 'Playfair Display',serif;margin:.3em 0 .4em;text-wrap:balance}
+.hero p{max-width:620px;margin:0;color:#D6E2DA;font-size:1.05rem}
+main{max-width:980px;margin:-40px auto 0;padding:0 20px 64px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.04);transition:box-shadow .3s,transform .3s}
+.card:hover{box-shadow:0 15px 40px rgba(0,0,0,.08);transform:translateY(-2px)}
+.card .head{display:flex;gap:14px;align-items:center}
+.card img{width:56px;height:56px;border-radius:14px;flex:none}
+.card h2{font:600 1.3rem/1.2 'Playfair Display',serif;margin:0}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;color:var(--pri);background:var(--soft);border-radius:20px;padding:3px 10px;margin-top:4px}
+.card p{margin:0;color:var(--mute)}
+.card ul{margin:0;padding-left:1.1em;color:var(--mute);font-size:.94rem}
+.open{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:30px;background:var(--pri);color:#fff;text-decoration:none;font-weight:600;transition:background .3s}
+.open:hover{background:var(--dark)}
+.open:focus-visible,.back:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+.info{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.box{background:var(--soft);border-radius:16px;padding:22px}
+.box h3{font:600 1.15rem 'Playfair Display',serif;margin:0 0 8px}
+.box p,.box ol{margin:0;color:var(--mute);font-size:.95rem}
+.box ol{padding-left:1.2em}.box li{margin:4px 0}
+footer{text-align:center;color:var(--mute);font-size:.85rem;padding:0 20px 40px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="../index.html"><b>Thiago Soares Campoli</b><small>Avaliação e Tratamento Psicológico</small></a>
+  <a class="back" href="../index.html">← Voltar ao site</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="eyebrow">Área do Cliente</div>
+  <h1>Aplicativos de apoio</h1>
+  <p>Recursos para usar no dia a dia, entre as sessões. Use o aplicativo que foi combinado com você no acompanhamento.</p>
+</div></section>
+
+<main>
+  <div class="grid" id="apps"></div>
+
+  <div class="info">
+    <div class="box">
+      <h3>Como instalar no celular</h3>
+      <ol>
+        <li><b>iPhone:</b> abra o aplicativo no Safari, toque em Compartilhar e depois em "Adicionar à Tela de Início".</li>
+        <li><b>Android:</b> abra no Chrome, toque nos três pontos e depois em "Instalar app".</li>
+      </ol>
+    </div>
+    <div class="box">
+      <h3>Seus dados</h3>
+      <p>Os registros ficam guardados no próprio aparelho, não vão para a internet. Por isso, use sempre o mesmo celular e faça o backup pela aba Sistema de cada aplicativo.</p>
+    </div>
+  </div>
+</main>
+
+<footer>&copy; 2026 Thiago Soares Campoli · CRP 08/25324</footer>
+
+<script>
+// Lista de aplicativos. Para adicionar um novo, copie um bloco e ajuste os campos.
+const APPS = [
+  {
+    nome: 'Meu OS',
+    para: 'Adolescentes e famílias',
+    icone: '../app/icon-192.png',
+    link: '../app/',
+    descricao: 'Rotina e responsabilidades em formato de jogo.',
+    itens: [
+      'Registro diário de cada tarefa: feita sozinho, com lembrete, com ajuda ou não feita',
+      'XP, níveis, ofensiva e medalhas',
+      'Conquistas e recados programados pelos pais'
+    ]
+  }
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('apps').innerHTML = APPS.map(a => `
+  <article class="card">
+    <div class="head"><img src="${esc(a.icone)}" alt=""><div><h2>${esc(a.nome)}</h2><span class="tag">${esc(a.para)}</span></div></div>
+    <p>${esc(a.descricao)}</p>
+    <ul>${a.itens.map(i => `<li>${esc(i)}</li>`).join('')}</ul>
+    <a class="open" href="${esc(a.link)}">Abrir aplicativo <span aria-hidden="true">→</span></a>
+  </article>`).join('');
+</script>
+</body>
+</html>
