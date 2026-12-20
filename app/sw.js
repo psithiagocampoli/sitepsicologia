@@ -1,6 +1,6 @@
 // Guarda o app no aparelho para abrir rápido e sem internet.
 // Ao publicar uma versão nova, aumente o número abaixo.
-const CACHE = 'app-v1';
+const CACHE = 'app-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
